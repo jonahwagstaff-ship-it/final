@@ -1,0 +1,16 @@
+# GitHub Pages configuration
+title: Jonah Wagstaff | Professional Portfolio
+description: Professional portfolio and resume
+
+url: https://jonahwagstaff.github.io
+
+# Source and output directories
+source: .
+destination: ./_site
+
+# Exclude files/directories from processing
+exclude:
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - README.md
